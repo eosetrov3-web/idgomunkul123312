@@ -1,0 +1,1707 @@
+﻿@font-face {
+  font-family: "gil bold";
+  src: url("fonts/gilroy/Gilroy-Bold.woff2"),
+       url("fonts/gilroy/Gilroy-Bold.woff");
+}
+
+@font-face {
+  font-family: "gil reg";
+  src: url("fonts/gilroy/Gilroy-Regular.woff2"),
+       url("fonts/gilroy/Gilroy-Regular.woff");
+}
+
+@font-face {
+  font-family: "gil semibold";
+  src: url("fonts/gilroy/Gilroy-Semibold.woff2"),
+       url("fonts/gilroy/Gilroy-Semibold.woff");
+}
+
+@font-face {
+  font-family: "op bold";
+  src: url("fonts/open sans/OpenSans-Bold.ttf");
+}
+
+* {
+ margin: 0px;
+ padding: 0px;
+}
+
+body {
+  margin: 0;
+  min-width: 1920px;
+  background: #fdfbfa;
+  color: #111112;
+  font-family: "gil reg";
+}
+
+
+.conteiner {
+  overflow: hidden;
+  background: #fdfbfa;
+}
+
+
+.site_header {
+  padding-top: 44px;
+  position: relative;
+  margin-top: 0;
+}
+
+.header_row {
+  display: flex;
+  align-items: center;
+}
+
+.header__row {
+  display: flex;
+  align-items: center;
+}
+
+.footer__row {
+  display: flex;
+  align-items: center;
+}
+
+.footer__bottom {
+  display: flex;
+  align-items: center;
+}
+
+.header_row {
+  width: 1452px;
+  height: 32px;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+
+.header__row {
+  width: 1452px;
+  height: 32px;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand__icon {
+  width: 14px;
+  height: 12px;
+}
+
+.brand__name {
+  font-family: "gil bold";
+  font-size: 28px;
+  line-height: 1;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  text-transform: uppercase;
+}
+
+.footer__nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  text-transform: uppercase;
+}
+
+.nav {
+  margin-left: 197px;
+  margin-right: auto;
+}
+
+.nav a {
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.footer__nav a {
+  font-size: 8px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.header_actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.header__bag img {
+  width: 20px;
+  height: 20px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 18px;
+  font-family: "gil semibold";
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.btn__dark {
+  background: #111112;
+  color: #fdfbfa;
+  font-size: 14px;
+}
+
+.btn__green {
+  background: #1ac84b;
+  color: #fff;
+}
+
+.btn__yellow {
+  background: #ffb21a;
+  color: #fff;
+}
+
+.btn__sm {
+  width: 96px;
+  min-width: 96px;
+  height: 43px;
+  padding: 0;
+  border-radius: 18px;
+  font-family: "gil semibold";
+  font-size: 14px;
+  line-height: 1;
+}
+
+.btn__tiny {
+  height: 26px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.btn__tinywide {
+  height: 26px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.btn__tiny {
+  width: 77px;
+}
+
+.btn__tinywide {
+  width: 91px;
+}
+
+.hero {
+  min-height: 1020px;
+  position: relative;
+  margin-top: -85px;
+}
+
+.hero_bg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  width: 1920px;
+  margin: 0 auto;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: 1920px 813px;
+}
+
+.hero_bg__shapes {
+  display: none;
+}
+
+.hero_bg__dishes {
+  top: 158px;
+  height: 813px;
+  background-image: url("img/hero_blog_bg.png");
+}
+
+.hero__inner {
+  position: relative;
+  padding-top: 328px;
+}
+
+.hero__content {
+  width: 726px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero__title {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: #202021;
+  font-family: "gil semibold";
+  font-size: 62px;
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+.hero__title_line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  min-height: 68px;
+  font-size: 72px;
+  white-space: nowrap;
+}
+
+.hero__title_line__top {
+  padding-left: 0;
+}
+
+.food_pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+.food_pill__apple {
+  width: 127px;
+  height: 75px;
+  margin: 0 -2px;
+}
+
+.food_pill__avocado {
+  width: 155px;
+  height: 82px;
+}
+
+.food_pill img {
+  width: 100%;
+  height: 100%;
+}
+
+.hero__text {
+  width: 599px;
+  margin: 68px auto 0;
+  color: #adaeaf;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.hero__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.hero__actions .btn {
+  height: 43px;
+  min-height: 43px;
+  padding: 0 23px;
+  border-radius: 18px;
+  font-size: 14px;
+}
+
+.video_link {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.video_link__icon {
+  width: 63.94px;
+  height: 66px;
+}
+
+.hero_divider {
+  width: 1px;
+  height: 247px;
+  margin: 54px auto 0;
+}
+
+.section {
+  padding: 0;
+  position: relative;
+}
+
+.section + .section {
+  margin-top: 130px;
+}
+
+.section_divider {
+  display: flex;
+  justify-content: center;
+  margin-top: 57px;
+  margin-bottom: 35px;
+}
+
+.section_divider__line {
+  width: 1px;
+  height: 140px;
+}
+
+.intro + .section_divider + .diets {
+  margin-top: 0;
+}
+
+.section_divider__delivery {
+  margin-top: 50px;
+  margin-bottom: 37px;
+}
+
+.diets + .section_divider__delivery + .delivery {
+  margin-top: 0;
+}
+
+.section_divider__benefits {
+  margin-top: 8px;
+  margin-bottom: 35px;
+}
+
+.order + .section_divider__benefits + .benefits_section {
+  margin-top: 0;
+}
+
+.section_divider__blog {
+  margin-top: 52px;
+  margin-bottom: 57px;
+}
+
+.benefits_section + .section_divider__blog + .blog {
+  margin-top: 0;
+}
+
+.section_divider__faq {
+  margin-top: 49px;
+  margin-bottom: 58px;
+}
+
+.blog + .section_divider__faq + .faq {
+  margin-top: 0;
+}
+
+.section_title {
+  margin: 0;
+  font-family: "op bold";
+  font-size: 38px;
+  line-height: 62px;
+  letter-spacing: 0;
+}
+
+.intro {
+  margin-top: 30px;
+}
+
+.intro__grid {
+  display: flex;
+  width: 1260px;
+  margin: 0 auto;
+  gap: 30px;
+  align-items: start;
+}
+
+.intro__left {
+  width: 470px;
+  flex: 0 0 470px;
+}
+
+.intro__right {
+  width: 760px;
+  flex: 0 0 760px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px 26px;
+  padding-top: 4px;
+}
+
+.intro__title {
+  width: 470px;
+  font-family: "op bold";
+  font-size: 38px;
+  line-height: 1.35;
+}
+
+.intro_arrow_pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 123px;
+  height: 43px;
+  margin: 0 10px;
+  border-radius: 22px;
+  vertical-align: middle;
+}
+
+.intro_arrow_pill img {
+  width: 123px;
+  height: 43px;
+}
+
+.intro__quote {
+  margin-top: 62px;
+}
+
+.intro__eyebrow {
+  margin: 0 0 18px;
+  color: #adaeaf;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.intro__quote_row {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  width: 450px;
+}
+
+.intro__quote_mark {
+  color: #ffb21a;
+  font-family: "gil bold";
+  font-size: 50px;
+  line-height: 0.85;
+}
+
+.intro__quote_text {
+  margin: 4px 0 0;
+  font-size: 16px;
+  line-height: 1.34;
+}
+
+.review_card {
+  width: 367px;
+  height: 146px;
+  border-radius: 20px;
+  background: #f5f5f5;
+  padding: 10px 16px 12px;
+}
+
+.review_card__stars {
+  position: relative;
+  color: #ffb21a;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+.review_card__name {
+  position: relative;
+}
+
+.review_card__text {
+  position: relative;
+}
+
+.review_card__name {
+  margin: 10px 0 8px;
+  font-family: "gil semibold";
+  font-size: 14px;
+  line-height: 1.1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.review_card__text {
+  margin: 0;
+  color: #adaeaf;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.diets__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 38px;
+}
+
+.diets {
+  margin-top: 76px;
+}
+
+.diets .wrap {
+  width: 1260px;
+  margin: 0 auto;
+}
+
+.diets .section_title {
+  font-family: "op bold";
+  font-size: 38px;
+  line-height: 62px;
+}
+
+.diets__arrows {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.diets__arrow_left {
+  width: 36px;
+  height: 18px;
+}
+
+.diets__arrow_right {
+  width: 36px;
+  height: 18px;
+}
+
+.diets__grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+}
+
+.diet_card {
+  width: 306px;
+  display: flex;
+  flex-direction: column;
+}
+
+.diet_card__image {
+  width: 306px;
+  height: 238px;
+  min-height: 238px;
+  max-height: 238px;
+  border-radius: 30px;
+}
+
+.diet_card__body {
+  padding-top: 14px;
+}
+
+.diet_card__name {
+  font-family: "op bold";
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.diet_card__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 13px;
+  color: #adaeaf;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.diet_card__kcal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 6px;
+  background: #efefef;
+  color: #6f7072;
+}
+
+.diet_card__text {
+  min-height: 52px;
+  margin: 13px 0 0;
+  color: #adaeaf;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.diet_card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.diet_card__price {
+  color: #adaeaf;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.diet_card__price strong {
+  color: #111112;
+  font-family: "op bold";
+  font-size: 28px;
+  line-height: 1;
+}
+
+.diet_card__price_value {
+  color: #111112;
+  font-family: "op bold";
+  font-size: 28px;
+  line-height: 1;
+}
+
+.diet_card .btn__tiny {
+  width: 86px;
+  height: 34px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.delivery {
+  margin-top: 120px;
+}
+
+.delivery .wrap {
+  width: 1340px;
+  margin: 0 auto;
+}
+
+.delivery__grid {
+  display: flex;
+  gap: 142px;
+  align-items: start;
+}
+
+.delivery__content {
+  width: 470px;
+  flex: 0 0 470px;
+}
+
+.delivery .section_title {
+  font-family: "op bold";
+  font-size: 38px;
+  line-height: 62px;
+}
+
+.delivery .section_copy {
+  width: 411px;
+  margin: 20px 0 0;
+  color: #111112;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.delivery_form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 16px;
+  margin-top: 58px;
+  width: 584px;
+}
+
+.delivery_form__city_input {
+  width: 345px;
+}
+
+.delivery_form__nip_input {
+  width: 223px;
+}
+
+.delivery_form input[type="text"] {
+  height: 44px;
+  padding: 0 20px;
+  border: 1px solid #e9e9e7;
+  border-radius: 18px;
+  background: transparent;
+  color: #111112;
+  font-size: 15px;
+  outline: none;
+}
+
+.delivery_form .btn__tinywide {
+  width: 104px;
+  height: 40px;
+  border-radius: 18px;
+  font-size: 13px;
+}
+
+.delivery__actions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  width: auto;
+  margin-top: 2px;
+}
+
+.locate_btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #111112;
+  font-size: 14px;
+  font-weight: 600;
+
+}
+
+.locate_btn img {
+  width: 18px;
+  height: 18px;
+}
+
+.locate_btn__input {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #111112;
+  font-family: "gil semibold";
+  font-size: 14px;
+  line-height: 1;
+  padding: 0;
+  height: auto;
+
+}
+
+.delivery__cities {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 20px;
+  row-gap: 40px;
+  margin-left: 0;
+  justify-content: start;
+  padding-top: 67px;
+  width: 760px;
+  flex: 0 0 760px;
+}
+
+.delivery__city {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #f5f5f5;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.trial {
+  margin-top: 120px;
+}
+
+.trial__card {
+  width: 1496px;
+  height: 775px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.trial__banner {
+  width: 1496px;
+  height: 775px;
+  max-width: none;
+  margin: 0;
+  display: block;
+}
+
+.trial__overlay {
+  position: absolute;
+  top: 255px;
+  left: 468px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 560px;
+}
+
+.trial__title {
+  margin: 0;
+  font-family: "op bold";
+  font-size: 38px;
+  line-height: 1.12;
+  color: #111112;
+}
+
+.trial__text {
+  margin: 18px 0 0;
+  font-size: 16px;
+  line-height: 1.35;
+  color: #2e2f30;
+}
+
+.trial__btn {
+  margin-top: 42px;
+  min-width: 166px;
+  height: 56px;
+  padding: 0 28px;
+  border-radius: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111112;
+  color: #fff;
+  font-family: "op bold";
+  font-size: 14px;
+  line-height: 1;
+}
+
+.order {
+  margin-top: 120px;
+}
+
+.order .wrap {
+  width: 1260px;
+  margin: 0 auto;
+}
+
+.order__grid {
+  display: flex;
+  gap: 30px;
+}
+
+.order__left .section_title {
+  width: 470px;
+  font-family: "op bold";
+  font-size: 38px;
+  line-height: 62px;
+}
+
+.order__title_pill {
+  display: inline-flex;
+  align-items: center;
+  width: 97px;
+  height: 43px;
+  margin-left: 10px;
+  justify-content: center;
+  border-radius: 0;
+  background: transparent;
+  margin-top: 0;
+  vertical-align: middle;
+}
+
+.order__title_pill_icon {
+  width: 97px;
+  height: 43px;
+}
+
+.order__image {
+  width: 444px;
+  max-width: none;
+  margin-top: 18px;
+  margin-left: 0;
+}
+
+.order__lead {
+  width: 420px;
+  margin: 8px 0 0;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.order_steps {
+  margin-top: 52px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.order_steps__item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.order_steps__number_line {
+  width: 219px;
+  height: 44px;
+}
+
+.order_steps__icon {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.order_steps__icon img {
+  max-width: 39px;
+  max-height: 39px;
+}
+
+.order_steps__copy {
+  font-size: 16px;
+  width: 500px;
+}
+
+.order_steps__title {
+  margin: 0;
+  font-family: "op bold";
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.order_steps__text {
+  margin: 8px 0 0;
+  color: #adaeaf;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.benefits_section {
+  margin-top: 110px;
+}
+
+.benefits_section .wrap {
+  width: 1260px;
+  margin: 0 auto;
+}
+
+.benefits_section .section_title {
+  font-family: "op bold";
+  font-size: 38px;
+  line-height: 62px;
+}
+
+.benefits_grid {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 0;
+  margin-top: 30px;
+}
+
+.benefit_card {
+  position: relative;
+  text-align: center;
+  width: 205px;
+}
+
+.benefit_card__icon {
+  width: 134px;
+  height: 128px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  border-radius: 16px;
+  background: #f5f5f5;
+}
+
+.benefit_card__icon img {
+  max-width: 34px;
+  max-height: 34px;
+}
+
+.benefit_card__title {
+  margin: 18px 0 8px;
+  font-family: "op bold";
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.benefit_card__text {
+  width: 225px;
+  margin: 0 auto;
+  color: #adaeaf;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.blog {
+  margin-top: 120px;
+}
+
+.blog .wrap {
+  width: 1260px;
+  margin: 0 auto;
+}
+
+.blog .section_title {
+  font-family: "op bold";
+  font-size: 38px;
+  line-height: 62px;
+}
+
+.blog_grid {
+  display: flex;
+  gap: 24px;
+  margin-top: 22px;
+}
+
+.blog__main {
+  width: 640px;
+}
+
+.blog__main > img {
+  width: 640px;
+  height: 312px;
+  border-radius: 24px;
+}
+
+.blog__main_body {
+  padding-top: 12px;
+}
+
+.blog__main_head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.blog__main_title {
+  margin: 0;
+  font-family: "op bold";
+  font-size: 16px;
+  line-height: 1.28;
+}
+
+.blog__side_title {
+  margin: 0;
+  font-family: "op bold";
+  font-size: 16px;
+  line-height: 1.28;
+}
+
+.blog__side_meta {
+  color: #adaeaf;
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.blog_author {
+  color: #adaeaf;
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.blog_author {
+  margin-top: 4px;
+}
+
+.blog__main_text {
+  margin: 12px 0 0;
+  color: #adaeaf;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.blog__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 596px;
+}
+
+.blog__side {
+  display: flex;
+  gap: 14px;
+  align-items: start;
+}
+
+.blog__side > div {
+  width: 436px;
+}
+
+.blog__side > img {
+  width: 146px;
+  height: 88px;
+  border-radius: 18px;
+}
+
+.blog__side_text {
+  margin: 8px 0 0;
+  color: #adaeaf;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.blog__side_meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.blog__side_author {
+  font-size: 14px;
+}
+
+.blog__side__compact .blog__side_text {
+  display: none;
+}
+
+.blog__side__compact .blog__side_meta {
+  margin-top: 16px;
+}
+
+.blog__read_time {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #adaeaf;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.blog__read_time img {
+  width: 13px;
+  height: 13px;
+}
+
+.faq {
+  margin-top: 120px;
+}
+
+.faq .wrap {
+  width: 1260px;
+  margin: 0 auto;
+}
+
+.faq__list {
+  border-top: 1px solid #e9e9e7;
+}
+
+.faq__item {
+  min-height: 108px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e9e9e7;
+  font-family: "op bold";
+  font-size: 28px;
+  line-height: 1.36;
+}
+
+.faq__question {
+  font-size: 28px;
+}
+
+.faq__arrow {
+  width: 36px;
+  height: 18px;
+}
+
+.footer__shape {
+  width: 85px;
+  height: 198px;
+  margin: 120px auto 0;
+  background-image: url("img/line_footer.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.site_footer {
+  width: 1920px;
+  height: 313px;
+  margin-top: 0;
+  margin-left: auto;
+  margin-right: auto;
+  background: #f5f5f5;
+  padding: 44px 0 32px;
+}
+
+.site_footer .wrap {
+  width: 1260px;
+  margin: 0 auto;
+}
+
+.site_footer .brand {
+  gap: 7px;
+}
+
+.site_footer .brand__icon {
+  width: 14px;
+  height: 12px;
+}
+
+.site_footer .brand__name {
+  font-family: "gil bold";
+  font-size: 28px;
+  line-height: 1;
+}
+
+.footer__row {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer__nav {
+  gap: 34px;
+  margin-left: 197px;
+  margin-right: auto;
+  font-size: 14px;
+}
+
+.footer__nav a {
+  font-size: 14px;
+  letter-spacing: 0;
+}
+
+.footer__contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.footer__contact_label {
+  color: #adaeaf;
+  font-size: 14px;
+}
+
+.footer__contact_phone {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.footer__bottom {
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 14px;
+   margin-top: 63px;
+}
+
+.footer__socials img {
+  width: 16px;
+  height: 16px;
+}
+
+.footer__copy {
+  margin-top: 87px;
+  color: #adaeaf;
+  font-size: 12px;
+  line-height: 1;
+}
+
+@media (max-width: 390px) {
+  body {
+    min-width: 390px;
+  }
+
+  .conteiner {
+    width: 390px;
+    margin: 0 auto;
+  }
+
+  .site_header {
+    padding-top: 16px;
+  }
+
+  .header__row {
+    width: 358px;
+    height: auto;
+    align-items: center;
+  }
+
+  .brand__name {
+    font-size: 22px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .header__actions {
+    margin-left: auto;
+    gap: 10px;
+  }
+
+  .btn__sm {
+    width: 78px;
+    min-width: 78px;
+    height: 34px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: auto;
+    margin-top: 0;
+    padding-bottom: 24px;
+  }
+
+  .hero_bg {
+    width: 390px;
+    background-size: 390px auto;
+  }
+
+  .hero_bg__dishes {
+    top: 78px;
+    height: 270px;
+  }
+
+  .hero__inner {
+    width: 358px;
+    margin: 0 auto;
+    padding-top: 126px;
+  }
+
+  .hero__content {
+    width: 100%;
+  }
+
+  .hero__title {
+    font-size: 36px;
+    line-height: 1.15;
+  }
+
+  .hero__title_line {
+    font-size: 36px;
+    min-height: 42px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .food_pill__apple {
+    width: 94px;
+    height: 56px;
+  }
+
+  .food_pill__avocado {
+    width: 108px;
+    height: 58px;
+  }
+
+  .hero__text {
+    width: 100%;
+    margin-top: 26px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .hero__actions {
+    margin-top: 22px;
+    gap: 16px;
+  }
+
+  .hero_divider,
+  .section_divider {
+    display: none;
+  }
+
+  .section + .section,
+  .diets,
+  .delivery,
+  .trial,
+  .order,
+  .benefits_section,
+  .blog,
+  .faq {
+    margin-top: 60px;
+  }
+
+  .intro {
+    margin-top: 22px;
+  }
+
+  .intro__grid {
+    width: 358px;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .intro__left,
+  .intro__right {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  .intro__right {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 0;
+  }
+
+  .section_title,
+  .intro__title,
+  .diets .section_title,
+  .delivery .section_title,
+  .order__left .section_title,
+  .benefits_section .section_title,
+  .blog .section_title {
+    font-size: 50px;
+    line-height: 1.1;
+  }
+
+  .intro__quote {
+    margin-top: 24px;
+  }
+
+  .intro__quote_row {
+    width: 100%;
+  }
+
+  .review_card {
+    width: 100%;
+    height: auto;
+    min-height: 120px;
+  }
+
+  .diets .wrap,
+  .delivery .wrap,
+  .order .wrap,
+  .benefits_section .wrap,
+  .blog .wrap,
+  .faq .wrap,
+  .site_footer .wrap {
+    width: 358px;
+  }
+
+  .diets__head {
+    margin-bottom: 20px;
+  }
+
+  .diets__arrows {
+    display: none;
+  }
+
+  .diets__grid {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .diet_card {
+    width: 358px;
+  }
+
+  .diet_card__image {
+    width: 358px;
+    height: 238px;
+  }
+
+  .delivery__grid {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .delivery__content {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  .delivery .section_copy {
+    width: 100%;
+    margin-top: 14px;
+  }
+
+  .delivery_form {
+    width: 100%;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .delivery_form__city_input,
+  .delivery_form__nip_input {
+    width: 100%;
+  }
+
+  .delivery__actions {
+    margin-top: 6px;
+  }
+
+  .delivery__cities {
+    width: 100%;
+    flex: 0 0 auto;
+    padding-top: 0;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 12px;
+    row-gap: 12px;
+  }
+
+  .trial .wrap {
+    width: 358px;
+  }
+
+  .trial__card {
+    width: 358px;
+    height: auto;
+    min-height: 240px;
+    border-radius: 24px;
+    background: #f5f5f5;
+    padding: 22px 16px;
+  }
+
+  .trial__banner {
+    display: none;
+  }
+
+  .trial__overlay {
+    position: static;
+    width: 100%;
+  }
+
+  .trial__btn {
+    margin-top: 20px;
+    height: 44px;
+    min-width: 128px;
+  }
+
+  .order__grid {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .order__left .section_title {
+    width: 100%;
+  }
+
+  .order__image {
+    width: 100%;
+    margin-top: 14px;
+  }
+
+  .order__lead {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .order_steps {
+    margin-top: 24px;
+    gap: 24px;
+  }
+
+  .order_steps__item {
+    gap: 10px;
+    align-items: center;
+  }
+
+  .order_steps__number_line {
+    width: 140px;
+    height: 28px;
+  }
+
+  .order_steps__icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .order_steps__copy {
+    width: calc(100% - 180px);
+  }
+
+  .benefits_grid {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 24px 0;
+    margin-top: 20px;
+  }
+
+  .benefit_card {
+    width: 172px;
+  }
+
+  .benefit_card__icon {
+    width: 96px;
+    height: 96px;
+  }
+
+  .benefit_card__text {
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .blog_grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .blog__main,
+  .blog__list {
+    width: 100%;
+  }
+
+  .blog__main > img {
+    width: 100%;
+    height: 220px;
+  }
+
+  .blog__main_head {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .blog__side {
+    gap: 10px;
+  }
+
+  .blog__side > img {
+    width: 120px;
+    height: 82px;
+  }
+
+  .blog__side > div {
+    width: calc(100% - 130px);
+  }
+
+  .faq__item {
+    min-height: 74px;
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .faq__question {
+    font-size: 20px;
+    line-height: 1.2;
+    padding-right: 10px;
+  }
+
+  .footer__shape {
+    display: none;
+  }
+
+  .site_footer {
+    width: 390px;
+    height: auto;
+    padding: 24px 0;
+  }
+
+  .footer__row {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .footer__nav {
+    margin-left: 0;
+    margin-right: 0;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .footer__contact {
+    font-size: 14px;
+  }
+
+  .footer__bottom {
+    margin-top: 24px;
+    align-items: center;
+  }
+
+  .footer__socials {
+    margin-top: 0;
+  }
+
+  .footer__copy {
+    margin-top: 16px;
+    font-size: 11px;
+    line-height: 1.3;
+  }
+}
+
+
+
